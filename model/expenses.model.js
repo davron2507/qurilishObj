@@ -23,5 +23,11 @@ const expensesSchema = new mongoose.Schema({
         enum: ['materials','labor','equipment','other'],
         required: true
     }
+},
+{
+    timestamps: true,
+    toJSON: {virtuals: true},
+    toObject: {virtuals: true}
+
 })
 export default mongoose.model('expenses', expensesSchema)

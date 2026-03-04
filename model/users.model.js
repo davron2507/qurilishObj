@@ -15,6 +15,12 @@ const usersSchema = new mongoose.Schema({
         enum: ['admin', 'manager', 'worker'],
         required: true
     }
+},
+{
+    timestamps: true,
+    toJSON: {virtuals: true},
+    toObject: {virtuals: true}
+
 })
 
 
